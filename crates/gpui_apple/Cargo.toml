@@ -82,3 +82,6 @@ cbindgen.workspace = true
 [target.'cfg(any(target_os = "macos", target_os = "ios"))'.dev-dependencies]
 gpui = { workspace = true, features = ["test-support"] }
 objc2-core-video = { workspace = true, features = ["CVBase"] }
+
+[target.'cfg(target_os = "macos")'.dev-dependencies]
+objc2-app-kit.workspace = true
